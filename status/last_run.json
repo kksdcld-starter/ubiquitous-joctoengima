@@ -1,8 +1,8 @@
 {
   "success": true,
-  "time_utc": "2026-12-02T18:11:24Z",
-  "time_cn": "2026-12-03 02:11:24",
-  "duration_s": 21,
+  "time_utc": "2026-12-03T22:05:33Z",
+  "time_cn": "2026-12-04 06:05:33",
+  "duration_s": 30,
   "note": "",
   "accounts": [
     {
@@ -11,7 +11,7 @@
       "state": "ok",
       "message": "续期成功",
       "http": 200,
-      "cookie_days_left": 15
+      "cookie_days_left": 14
     }
   ]
 }
