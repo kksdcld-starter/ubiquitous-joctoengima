@@ -1,17 +1,17 @@
 {
   "success": true,
-  "time_utc": "2026-12-11T12:00:29Z",
-  "time_cn": "2026-12-11 20:00:29",
-  "duration_s": 30,
+  "time_utc": "2026-12-12T12:19:07Z",
+  "time_cn": "2026-12-12 20:19:07",
+  "duration_s": 25,
   "note": "",
   "accounts": [
     {
       "name": "account-1",
       "ok": true,
       "state": "ok",
-      "message": "续期成功",
+      "message": "续期成功; Cookie 将在约 6 天内过期, 请尽快更新",
       "http": 200,
-      "cookie_days_left": 7
+      "cookie_days_left": 6
     }
   ]
 }
